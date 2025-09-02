@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "fabric-docs-reference",
+	"version": "${version}",
+	"name": "Fabric docs reference",
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"icon": "assets/fabric-docs-reference/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [ "com.example.docs.FabricDocsReference" ]
+	},
+	"mixins": [ "fabric-docs-reference.mixins.json" ],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

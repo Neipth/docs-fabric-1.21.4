@@ -1,0 +1,58 @@
+---
+title: Configurando tu entorno de desarrolllo
+description: Una guía paso a paso para como configurar un entorno de desarollo para crear mods usando Fabric.
+sidebar:
+  # Set a custom label for the link
+  label: Configurando tu entorno de desarrolllo
+  # Set a custom order for the link (lower numbers are displayed higher up)
+  order: 2
+---
+
+import { Aside } from '@astrojs/starlight/components';
+import { ContributorList } from "starlight-contributor-list";
+
+Para empezar a desarollar mods usando Fabric, necesitarás configurar un entorno de desarrollo usando IntelliJ IDEA.
+
+## Instalar Java 21
+Para desarrollar mods para Minecraft 1.21.4, necesitarás instalar JDK 21.
+
+### Descarga el instalador de Java 21
+
+Para instalar Java 21, debes descargar el instalar desde [Adoptium](https://adoptium.net/en-GB/temurin/releases/?os=windows&package=jdk&version=21&arch=x64&mode=filter).
+
+Querrás descargar la versión `Windows Installer (.msi)`:
+
+![Página de descargas de Adoptium con el Windows Installer (.msi) remarcado](./src/assets/primeros-pasos/windows-download-java.webp)
+
+Escoge `x64` si tienes un sistema operativo de 64 bits.
+
+La mayoría de las computadoras modernas tienen un sistema operativo de 64 bits. Si no estás seguro, intenta con la descarga de 64 bits.
+
+## Instalando IntelliJ IDEA
+
+<Aside>
+Obviamente puedes usar otros IDEs, como Eclipse o Visual Studio Code, pero la mayoría de las páginas en esta documentación asumirán que estás usando IntelliJ IDEA - deberías visitar la documentación para tu IDE si estás usando alguno diferente.
+</Aside>
+
+Si no tienes IntelliJ IDEA instalado, puedes descargarlo desde la [página web oficial](https://www.jetbrains.com/idea/download/) - sigue los pasos de instalación para tu sistema operativo.
+
+La edición de Comunidad de IntelliJ IDEA es gratis y de fuente abierta, y es la versión recomendada para desarrollar mods con Fabric.
+
+Puede que tengas que deslizar la página hacia abajo para encontrar los enlaces para descargar la edición de Comunidad - se ve de la siguiente manera:
+
+![Sugerencia de descarga de IntelliJ edición de Comunidad](./src/assets/primeros-pasos/idea-community.webp)
+
+## Instalando _Plugins_ en IDEA
+
+Aunque estos plugins no son estrictamente necesarios, hacen el desarrollo de mods con Fabric mucho más fácil - deberías considerar instalarlos.
+
+### Minecraft Development
+
+El plugin de Minecraft Development provee soporte para desarrollar mods con Fabric, y es el plugin más importante para instalar.
+
+Puedes instalarlo abriendo IntelliJ IDEA, y luego navegando a `File > Settings > Plugins > Marketplace Tab` - busca `Minecraft Development` en la barra de búsqueda, y luego haz clic en el botón de `Install` (Instalar).
+
+Alternativamente, puedes descargarlo desde la [página web del plugin](https://plugins.jetbrains.com/plugin/8327-minecraft-development) y luego puedes instalarlo navegando a `File > Settings > Plutins > Install Plugin from Disk`.
+
+## Autores
+<ContributorList githubRepo="Neipth/docs-fabric-1.21.4"/>
